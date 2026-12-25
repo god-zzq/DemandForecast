@@ -1,5 +1,7 @@
 # DemandForecast
 
+[简体中文](README.zh-CN.md)
+
 Measure how delayed reporting affects daily bike rental forecasts. Replay each forecast with only the counts available on its issue date.
 
 ```mermaid
