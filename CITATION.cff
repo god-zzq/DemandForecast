@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this software snapshot when reusing the analysis."
+type: software
+title: "DemandForecast • Can one bad month explain the gap?"
+authors:
+  - name: "zaki-zzz"
+version: 0.2.0
+date-released: '2026-12-25'
+repository-code: "https://github.com/zaki-zzz/DemandForecast"
+license: MIT

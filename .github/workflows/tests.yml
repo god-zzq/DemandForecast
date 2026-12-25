@@ -14,3 +14,13 @@ jobs:
       - run: python -m unittest discover -v
       - run: python -S check.py
 
+
+      - name: Compare exported analysis with fresh output and chart
+        run: |
+          python -S influence.py > /tmp/experiment.json
+          python - <<'PY'
+          import json, pathlib
+          values=json.load(open('influence.json'))
+          assert values == json.load(open('/tmp/experiment.json'))
+          assert json.dumps(values) in pathlib.Path('index.html').read_text()
+          PY

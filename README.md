@@ -7,6 +7,12 @@ flowchart LR
     Daily[Daily counts] --> Cutoff[Reporting cutoff] --> Models[Weekday and ridge forecasts] --> Errors[Paired errors]
 ```
 
+**[Explore the study](https://zaki-zzz.github.io/DemandForecast/)** · [Download v0.2.0](https://github.com/zaki-zzz/DemandForecast/releases/tag/v0.2.0)
+
+A seven-day reporting delay raises daily mean absolute error by 244.5 rentals in the Washington simulation. A separate factorial comparison finds a positive input-versus-training delay gap in every one of 819 overlapping deletion windows. [Sensitivity analysis](influence.md).
+
+![Study overview](study.png)
+
 ## Run from the repository root
 
 ```sh
@@ -14,6 +20,8 @@ python -S check.py
 python -S replay.py
 python -m pip install numpy==2.0.2
 python -m unittest discover -v
+python -S influence.py
+# Open index.html for the offline interactive chart.
 ```
 
 [Washington study](demand-study.md) · [Seoul replication](seoul-study.md) · [Factorial comparison](factorial-study.md)
