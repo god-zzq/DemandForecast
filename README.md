@@ -12,6 +12,7 @@ flowchart LR
 ```sh
 python -S check.py
 python -S replay.py
+python -m pip install numpy==2.0.2
 python -m unittest discover -v
 ```
 
@@ -22,3 +23,4 @@ python -m unittest discover -v
 Code under MIT. The two linked city studies credit UCI sources, transformations and CC BY 4.0 terms for the data. No live API required.
 
 AI-assisted development. Research results are exploratory and unpublished.
+
