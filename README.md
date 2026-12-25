@@ -24,3 +24,5 @@ Code under MIT. The two linked city studies credit UCI sources, transformations 
 
 AI-assisted development. Research results are exploratory and unpublished.
 
+
+[Contiguous date deletion analysis](influence.md)
